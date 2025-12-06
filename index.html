@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todofy – Enhanced Todo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <h1>todofy</h1>
+      <div class="header-buttons">
+        <button id="deleteAllBtn" class="delete-all-btn">🗑️</button>
+        <button id="themeToggle" class="theme-btn">🌙</button>
+      </div>
+    </div>
+
+    <!-- Search & Filters -->
+    <div class="filter-box">
+      <input id="searchInput" type="text" placeholder="Search todos..." />
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="active">Active</button>
+        <button class="filter" data-filter="completed">Completed</button>
+      </div>
+    </div>
+
+    <!-- Add Todo -->
+    <div class="add-box">
+      <input id="addInput" type="text" placeholder="Add a new todo..." />
+      <button id="addBtn">Add</button>
+    </div>
+
+    <!-- Todo List -->
+    <div id="todoList" class="todo-list"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
